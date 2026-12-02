@@ -1,5 +1,18 @@
 # @fungi.computer/forage
 
+## 0.7.0
+
+### Minor Changes
+
+- Changes since 0.6.7:
+
+  - feat(apps): require an approved shell role for full access
+
+### Patch Changes
+
+- Updated dependencies
+  - @fungi.computer/puffball@0.20.0
+
 ## 0.6.7
 
 ### Patch Changes

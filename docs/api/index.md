@@ -732,7 +732,7 @@ function appToolFamilySchemas(
     | "apps.call"
     | "app.storage"
     | "app.events.emit"
-    | "team.workbenchHost"
+    | "team.shell"
     | "marketplace.browse"
     | "marketplace.purchase"
     | "workflow.run"
@@ -768,7 +768,7 @@ arguments; this projection supplies neither defaults nor handlers.
 `"computer.readFile"` \| `"computer.writeFile"` \| `"computer.execute"` \|
 `"llm.generation"` \| `"media.generation"` \| `"media.share"` \|
 `"games:servers"` \| `"git.repository"` \| `"apps.open"` \| `"apps.call"` \|
-`"app.storage"` \| `"app.events.emit"` \| `"team.workbenchHost"` \|
+`"app.storage"` \| `"app.events.emit"` \| `"team.shell"` \|
 `"marketplace.browse"` \| `"marketplace.purchase"` \| `"workflow.run"` \|
 `"workflow.publish"` \| `"workflow.arm"` \| `"world"` \| `"channels.read"` \|
 `"channels.personal.manage"`)[]; `kind`: `"ready"` \| `"unindexed"`; `tools`:
