@@ -267,3 +267,10 @@ has no tools. App-owned selectors remain row data; the host constructs the
 invocation through that App's call owner. The projection supplies no handlers,
 binding defaults or authority. SDK modules and labelled MCP tools can consume
 the same rows and validators.
+
+The returned `requires` list preserves the call method's App capability IDs,
+including Tracker's `team.issue-index.read`. For example, a family backed by an
+issue-index reader retains `requires: ["team.issue-index.read"]`; discovery does
+not turn that requirement into a grant. The host still admits the call before
+executing it. The API reference and packed consumer types expose the same
+capability requirement.

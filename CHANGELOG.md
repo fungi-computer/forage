@@ -1,5 +1,16 @@
 # @fungi.computer/forage
 
+## 0.7.1
+
+### Patch Changes
+
+- Changes since 0.7.0:
+
+  - fix(forage): publish tracker read permission in app projections
+
+- Updated dependencies
+  - @fungi.computer/puffball@0.21.0
+
 ## 0.7.0
 
 ### Minor Changes

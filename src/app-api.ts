@@ -138,7 +138,10 @@ const familyInventory = z.lazy(() =>
 
 /** Decode the signed listing before compiling dynamic discovery schemas.
  * Rows retain App-owned selectors as data. Hosts supply call admission and
- * invocation arguments; this projection supplies neither defaults nor handlers. */
+ * invocation arguments; this projection supplies neither defaults nor handlers.
+ * The call's capability requirements are preserved, including
+ * `team.issue-index.read` for tools that read the Team's issue index. Discovery
+ * does not grant those capabilities; the host must admit the call. */
 export function appToolFamilySchemas(api: AppApi, reply: unknown) {
   const family = api.toolFamily;
   if (family === undefined) return null;

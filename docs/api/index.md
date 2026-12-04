@@ -709,6 +709,7 @@ function appToolFamilySchemas(
   effect: "write" | "external" | "read";
   requires: readonly (
     | "approvals"
+    | "team.issue-index.read"
     | "agent.list"
     | "agent.manage"
     | "agent.rename"
@@ -749,7 +750,10 @@ function appToolFamilySchemas(
 
 Decode the signed listing before compiling dynamic discovery schemas. Rows
 retain App-owned selectors as data. Hosts supply call admission and invocation
-arguments; this projection supplies neither defaults nor handlers.
+arguments; this projection supplies neither defaults nor handlers. The call's
+capability requirements are preserved, including `team.issue-index.read` for
+tools that read the Team's issue index. Discovery does not grant those
+capabilities; the host must admit the call.
 
 #### Parameters
 
@@ -761,8 +765,8 @@ arguments; this projection supplies neither defaults nor handlers.
 #### Returns
 
 \| \{ `name`: `string`; `call`: `string`; `effect`: `"write"` \| `"external"` \|
-`"read"`; `requires`: readonly ( \| `"approvals"` \| `"agent.list"` \|
-`"agent.manage"` \| `"agent.rename"` \| `"agent.avatar"` \|
+`"read"`; `requires`: readonly ( \| `"approvals"` \| `"team.issue-index.read"`
+\| `"agent.list"` \| `"agent.manage"` \| `"agent.rename"` \| `"agent.avatar"` \|
 `"agent.instructions"` \| `"agent.toolPolicy"` \| `"agent.extensions"` \|
 `"agent.stop"` \| `"agent.read"` \| `"agent.send"` \| `"computer.list"` \|
 `"computer.readFile"` \| `"computer.writeFile"` \| `"computer.execute"` \|

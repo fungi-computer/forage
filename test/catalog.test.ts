@@ -1462,7 +1462,7 @@ it("describes published family rows using the signed listing and authored input 
       run: {
         description: "Run",
         effect: "write" as const,
-        requires: [],
+        requires: ["team.issue-index.read"] as const,
         input: { type: "object" },
         output: { type: "object" },
       },
@@ -1474,6 +1474,8 @@ it("describes published family rows using the signed listing and authored input 
   });
   expect(family?.name).toBe("flows");
   expect(family?.call).toBe("run");
+  expect(family?.requires).toEqual(["team.issue-index.read"]);
+  expect(family?.effect).toBe("write");
   const operation = family?.tools[0];
   expect(operation?.row).toEqual(tool);
   expect(

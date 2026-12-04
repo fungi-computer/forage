@@ -61,3 +61,10 @@ void validators;
 
 const absentFamily = appToolFamilySchemas(hiddenApi, { kind: "unindexed" });
 void absentFamily;
+
+// A published family projection carries Tracker's read requirement in its
+// public return type. Discovery still leaves admission to the host.
+const issueIndexRead: NonNullable<
+  ReturnType<typeof appToolFamilySchemas>
+>["requires"][number] = "team.issue-index.read";
+void issueIndexRead;
