@@ -1,5 +1,18 @@
 # @fungi.computer/forage
 
+## 0.8.0
+
+### Minor Changes
+
+- Changes since 0.7.2:
+
+  - feat(forage): list Apps that declare the computer.create permission
+
+### Patch Changes
+
+- Updated dependencies
+  - @fungi.computer/puffball@0.22.0
+
 ## 0.7.2
 
 ### Patch Changes

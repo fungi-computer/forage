@@ -1318,6 +1318,29 @@ it("omits hidden App operations from discovery while retaining direct RPC valida
   expect(direct.input.safeParse({ cursor: 1 }).success).toBe(false);
 });
 
+it("lists an App method that requires the computer.create permission with that requirement", () => {
+  const api = {
+    methods: {
+      createComputer: {
+        description: "Create a Computer for the Team",
+        effect: "write" as const,
+        requires: ["computer.create" as const],
+        input: { type: "object", properties: {}, additionalProperties: false },
+        output: { type: "object", properties: {}, additionalProperties: false },
+      },
+    },
+  };
+  expect(foragePackage.appMethodSchemas(api).createComputer?.requires).toEqual([
+    "computer.create",
+  ]);
+  expect(foragePackage.appApiOperations("APP", api)).toMatchObject([
+    {
+      path: "APP.createComputer",
+      capabilityNotes: "effect: write; requires: computer.create",
+    },
+  ]);
+});
+
 it.each(["input", "output"] as const)(
   "describes an immutable App declaration without copying its %s projection",
   (direction) => {
