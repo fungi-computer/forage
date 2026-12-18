@@ -1,5 +1,11 @@
 # @fungi.computer/forage
 
+## 0.8.16
+
+### Patch Changes
+
+- @fungi.computer/puffball@0.26.1
+
 ## 0.8.15
 
 ### Patch Changes
