@@ -1,5 +1,16 @@
 # @fungi.computer/forage
 
+## 0.8.22
+
+### Patch Changes
+
+- Changes since 0.8.21:
+
+  - fix(tooling): pack each package once for every stranger proof
+
+- Updated dependencies
+  - @fungi.computer/puffball@0.26.7
+
 ## 0.8.21
 
 ### Patch Changes
