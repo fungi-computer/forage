@@ -1,5 +1,15 @@
 # @fungi.computer/forage
 
+## 0.8.25
+
+### Patch Changes
+
+- Republish current source after an earlier publication advanced npm beyond the
+  source version.
+- Updated dependencies
+- Updated dependencies
+  - @fungi.computer/puffball@0.26.10
+
 ## 0.8.23
 
 ### Patch Changes
