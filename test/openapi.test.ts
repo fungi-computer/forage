@@ -1,3 +1,4 @@
+import { hangLimitMs } from "../../../tooling/repository/scripts/test-limits.mjs";
 import { expect, it } from "vitest";
 import { spawnSync } from "node:child_process";
 import { jsonSchemaToZod } from "../src/index.js";
@@ -594,7 +595,7 @@ it.each([
         cwd: new URL("..", import.meta.url),
         input: source,
         encoding: "utf8",
-        timeout: 5000,
+        timeout: hangLimitMs,
         maxBuffer: 128 * 1024,
       },
     );

@@ -1,5 +1,18 @@
 # @fungi.computer/forage
 
+## 0.9.0
+
+### Minor Changes
+
+- Changes since 0.8.30:
+
+  - feat(agar): let an app ask to read the team's billing
+
+### Patch Changes
+
+- Updated dependencies
+  - @fungi.computer/puffball@0.27.0
+
 ## 0.8.30
 
 ### Patch Changes

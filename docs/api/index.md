@@ -743,6 +743,7 @@ function appToolFamilySchemas(
     | "world"
     | "channels.read"
     | "channels.personal.manage"
+    | "billing.read"
   )[];
   kind: "ready" | "unindexed";
   tools: object[];
@@ -776,8 +777,8 @@ capabilities; the host must admit the call.
 `"apps.call"` \| `"app.storage"` \| `"app.events.emit"` \| `"team.shell"` \|
 `"marketplace.browse"` \| `"marketplace.purchase"` \| `"workflow.run"` \|
 `"workflow.publish"` \| `"workflow.arm"` \| `"world"` \| `"channels.read"` \|
-`"channels.personal.manage"`)[]; `kind`: `"ready"` \| `"unindexed"`; `tools`:
-`object`[]; \} \| `null`
+`"channels.personal.manage"` \| `"billing.read"`)[]; `kind`: `"ready"` \|
+`"unindexed"`; `tools`: `object`[]; \} \| `null`
 
 ---
 
