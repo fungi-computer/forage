@@ -602,7 +602,6 @@ it.each([
     expect(child.status, child.stderr.slice(-1000)).toBe(0);
     expect(child.stdout).toBe("nodes_limit");
   },
-  10_000,
 );
 
 it("refuses regex and unknown schema constraints before compilation", async () => {
