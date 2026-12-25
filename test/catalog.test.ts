@@ -1341,6 +1341,29 @@ it("lists an App method that requires the computer.create permission with that r
   ]);
 });
 
+it("tells an Agent which right to the Team's pages an App method needs", () => {
+  const empty = {
+    type: "object",
+    properties: {},
+    additionalProperties: false,
+  };
+  const method = (requires: "pages.read" | "pages.manage") => ({
+    description: "Work with the Team's pages",
+    effect: "write" as const,
+    requires: [requires],
+    input: empty,
+    output: empty,
+  });
+  expect(
+    foragePackage.appApiOperations("APP", {
+      methods: { list: method("pages.read"), share: method("pages.manage") },
+    }),
+  ).toMatchObject([
+    { capabilityNotes: "effect: write; requires: pages.read" },
+    { capabilityNotes: "effect: write; requires: pages.manage" },
+  ]);
+});
+
 it.each(["input", "output"] as const)(
   "describes an immutable App declaration without copying its %s projection",
   (direction) => {

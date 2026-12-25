@@ -725,16 +725,19 @@ function appToolFamilySchemas(
     | "computer.writeFile"
     | "computer.execute"
     | "computer.create"
+    | "computer.manage"
     | "llm.generation"
     | "media.generation"
     | "media.share"
     | "games:servers"
     | "git.repository"
     | "apps.open"
+    | "apps.fork"
     | "apps.call"
     | "app.storage"
     | "app.events.emit"
     | "team.shell"
+    | "team.settings"
     | "marketplace.browse"
     | "marketplace.purchase"
     | "workflow.run"
@@ -744,6 +747,8 @@ function appToolFamilySchemas(
     | "channels.read"
     | "channels.personal.manage"
     | "billing.read"
+    | "pages.read"
+    | "pages.manage"
   )[];
   kind: "ready" | "unindexed";
   tools: object[];
@@ -772,13 +777,15 @@ capabilities; the host must admit the call.
 `"agent.instructions"` \| `"agent.toolPolicy"` \| `"agent.extensions"` \|
 `"agent.stop"` \| `"agent.read"` \| `"agent.send"` \| `"computer.list"` \|
 `"computer.readFile"` \| `"computer.writeFile"` \| `"computer.execute"` \|
-`"computer.create"` \| `"llm.generation"` \| `"media.generation"` \|
-`"media.share"` \| `"games:servers"` \| `"git.repository"` \| `"apps.open"` \|
-`"apps.call"` \| `"app.storage"` \| `"app.events.emit"` \| `"team.shell"` \|
+`"computer.create"` \| `"computer.manage"` \| `"llm.generation"` \|
+`"media.generation"` \| `"media.share"` \| `"games:servers"` \|
+`"git.repository"` \| `"apps.open"` \| `"apps.fork"` \| `"apps.call"` \|
+`"app.storage"` \| `"app.events.emit"` \| `"team.shell"` \| `"team.settings"` \|
 `"marketplace.browse"` \| `"marketplace.purchase"` \| `"workflow.run"` \|
 `"workflow.publish"` \| `"workflow.arm"` \| `"world"` \| `"channels.read"` \|
-`"channels.personal.manage"` \| `"billing.read"`)[]; `kind`: `"ready"` \|
-`"unindexed"`; `tools`: `object`[]; \} \| `null`
+`"channels.personal.manage"` \| `"billing.read"` \| `"pages.read"` \|
+`"pages.manage"`)[]; `kind`: `"ready"` \| `"unindexed"`; `tools`: `object`[]; \}
+\| `null`
 
 ---
 

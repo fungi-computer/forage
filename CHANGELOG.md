@@ -1,5 +1,21 @@
 # @fungi.computer/forage
 
+## 0.10.0
+
+### Minor Changes
+
+- Changes since 0.9.1:
+
+  - feat(nacre): give the team's pages two rights an app must ask for
+  - fix(hub): settle the Manage Computers checks and regenerate the docs
+  - fix(forage): fix the Puffball link in the README
+  - fix(repository): describe the Settings permission in the package references
+
+### Patch Changes
+
+- Updated dependencies
+  - @fungi.computer/puffball@0.29.0
+
 ## 0.9.1
 
 ### Patch Changes

@@ -79,10 +79,10 @@ npm install @fungi.computer/forage
 ```
 
 The package ships ESM only and depends on Zod, YAML, JSON Schema Ref Parser and
-[App Release](../puffball/README.md) at runtime. Each operation's input and
-output is any schema that implements Standard JSON Schema, such as a Zod 4
-schema; Forage only renders the JSON Schema it describes. Its discovery
-entrypoint is `@fungi.computer/forage`; host-only OpenAPI intake is
+[App Release](https://github.com/fungi-computer/puffball) at runtime. Each
+operation's input and output is any schema that implements Standard JSON Schema,
+such as a Zod 4 schema; Forage only renders the JSON Schema it describes. Its
+discovery entrypoint is `@fungi.computer/forage`; host-only OpenAPI intake is
 `@fungi.computer/forage/openapi`. The pure JSON-Schema subset decoder is
 `@fungi.computer/forage/json-schema-subset`: `jsonSchemaSubset()` validates
 remote schemas before the shared `jsonSchemaToZod` compiler reads them. The
