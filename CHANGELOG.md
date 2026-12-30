@@ -1,5 +1,12 @@
 # @fungi.computer/forage
 
+## 0.10.8
+
+### Patch Changes
+
+- Updated dependencies
+  - @fungi.computer/puffball@0.30.6
+
 ## 0.10.7
 
 ### Patch Changes
